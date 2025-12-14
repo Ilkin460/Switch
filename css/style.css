@@ -1,0 +1,557 @@
+:root {
+    --yasil: #54d154;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    height: 100vh;
+    background: url('../img/headerbg.jpg') center/cover;
+}
+nav { padding: 5px 30px; }
+
+menu li {
+    padding: 0 10px;
+} 
+menu li a {
+    display: inline-block;
+    font: bold 1em 'Proxima Nova';
+    color: #fff;
+    padding: 5px 0;
+    border-top: 5px solid #00000000;
+}
+#search { display: flex; } 
+#search input, #search button {
+    height: 27px;
+    border: none;
+    outline: none;
+    background: #ffffffcc;
+    padding: 0 1em;
+}
+#search [type=search] { border-radius: 1em 0 0 1em }
+#search [type=submit] { border-radius: 0 1em 1em 0 }
+#search [type=submit] img { height: 14px;}
+.scroll{
+    background-color: #fff;
+    opacity: 0.7;
+    font: 1em "Proxima Nova";
+    color: #111;
+    text-align: center;
+    border-radius: 16px;
+    border: none;
+    padding: 3px 20px;
+    margin-bottom: 15px;
+}
+h1 {
+    font: bold 2em Montserrat;
+    color: #fff;
+}
+h2 {
+    font: 1.3em Montserrat;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #818181;
+}
+h3 {
+    font: bold 1.5em 'Proxima Nova';
+    color: #828181;
+}
+h6 {
+    font: 1em 'Myriad Pro';
+    color: #b3b3b3;
+}
+hr {
+    width: 43px;
+    height: 2px;
+    border: none;
+    background: #818181;
+}
+.bg-yasil h2 { color: #207b20; }
+.bg-yasil h6 { color: #2b9b2b; }
+.bg-yasil hr { background: #207b20; }
+
+main section { 
+    padding: 40px 0;
+    text-align: center;
+}
+#col3{ padding: 20px 0;}
+#col3 article { padding: 20px 1em;}
+#col3 h3{
+    padding-top: 20px;
+}
+#col3 p,h6{
+    font-size: 1em "Open Sans";
+    color: #b7b3b3;
+    text-align: center;
+    padding: 20px 26px;
+    margin-bottom: 20px;
+}
+#col3 a{
+    background-color: var(--yasil);
+    border: none;
+    font:bold 1em "Proxima Nova";
+    color: #fff;
+    border-radius: 15px;
+    padding: 5px 20px;
+}
+.iconbg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 140px;
+    height: 140px;
+    border-radius: 28px;
+    background: #e1f3e1;
+    color: var(--yasil);
+    font-size: 4.6em;
+}
+
+#btn3 { 
+    display: flex;
+    justify-content: center;
+    margin: 50px 0;
+}
+#btn3 button { 
+    height: 33px;
+    border: 1px solid #2b9b2b;
+    padding: 0 20px;
+    font: 1em 'Proxima Nova';
+    background: #fff;
+    color: #2b9b2b;
+}
+.view a{
+    color: #ffffff;
+    font: 1.1em "Proxima Nova";
+    text-align: center;
+    background-color: #2b9b2b;
+    border: none;
+    border-radius: 15px;
+    padding: 5px 15px;
+}
+.view{
+    margin: 30px 0;
+}
+ 
+#btn3 button:first-child { border-radius: 1em 0 0 1em; }
+#btn3 button:last-child { border-radius: 0 1em 1em 0; }
+
+#gallery img {
+    width: 100%;
+    padding: .5em 1em;
+}
+.ceo{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.ceo img{
+    width: 64px;
+    height: 64px;
+}
+.ceo h5{
+    padding: 5px;
+}
+.ceo h6{
+    padding: 0 5px;
+}
+.testimonials{
+    padding-top: 5px;
+    font: 1em "Proxima Nova";
+    color: #444444;
+    text-align: center;
+}
+
+.bg-boz {
+    
+    background-color: #f7f7f7;
+    padding: 60px 15px;
+    text-align: center; 
+}
+#clients{
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 700px; 
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+#clients img {
+    width: calc(33.333% - 20px); 
+    flex-shrink: 1;
+    flex-grow: 0; 
+    max-height: 50px; 
+    width: auto;      
+    margin: 20px; 
+    object-fit: contain;
+}
+.see a {
+    color: #444;
+    font: 1.1em "Proxima Nova";
+    text-align: center;
+    background-color: #dddcdc;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 25px;
+}
+.see {
+    margin: 20px;
+}
+footer {
+    background-color: #333333; 
+    color: #cccccc;
+    padding: 60px 0; 
+    font-family: 'Open Sans', sans-serif; 
+}
+
+footer .container {
+    width: 90%;
+    max-width: 1140px; 
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column; 
+    gap: 50px;
+}
+
+
+.footer-col {
+    text-align: center;
+}
+
+.footer-col h3 {
+    font-family: 'Proxima Nova', sans-serif;
+    color: #ffffff;
+    font-size: 1.1em;
+    margin-bottom: 5px; 
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.footer-content hr{
+    margin: 0 auto 10px auto;
+    width: 40px;
+    height: 2px;
+    border: none;
+    background: #818181;
+}
+
+.about-us p {
+    font: 1em "Proxima Nova";
+    text-align: center;;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center; 
+    gap: 8px;
+}
+
+.recent-posts ul {
+    
+    max-width: 300px; 
+    margin: 0 auto; 
+    display: flex;
+    flex-direction: column; 
+    gap: 15px;
+    text-align: left;
+}
+
+.recent-posts ul li {
+    display: flex; 
+    align-items: flex-start; 
+    gap: 10px; 
+    list-style: none; 
+}
+
+.post-thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover; 
+    flex-shrink: 0; 
+    border-radius: 3px; 
+}
+
+.post-info {
+    display: flex;
+    flex-direction: column; 
+    text-align: left;
+    gap: 5px;
+    margin-top: 10px;
+    flex-grow: 1; 
+}
+
+.post-title {
+    color: white; 
+    font-size: 0.9em;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.post-tag {
+    font: 0.75em "Montserrat";
+    font-weight: 100;
+    padding: 3px 5px;
+    color: white;
+    display: inline-block;
+    width: fit-content;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 2px;
+    text-align: center;
+}
+
+.magazine { background-color: var(--yasil); }
+.ui-design { background-color: #f1c40f; } 
+.photography { background-color: #3498db; }
+.book { background-color: #e74c3c; } 
+
+.contact-info p {
+    font-size: 0.9em;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+.contact-info{
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    max-width: 300px; 
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #444444; 
+    border: none;
+    color: white;
+    font-size: 0.9em;
+    resize: none;
+    font-family: inherit;
+    border-radius: 3px;
+    text-align: center; 
+}
+
+.send-btn {
+    max-width: 300px; 
+    padding: 15px 30px; 
+    background-color: var(--yasil); 
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-family: 'Proxima Nova', sans-serif;
+    border-radius: 0; 
+}
+
+.team-members {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 30px;
+    margin: 40px auto;
+    max-width: 300px;
+}
+
+.member {
+    position: relative;
+    width: 100%;
+    text-align: center;
+}
+
+.member-photo-wrapper {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 0 0 5px white; 
+}
+
+.member-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.member-name {
+    color: white;
+    font: 1em "Proxima Nova";
+    margin-bottom: 8px;
+}
+
+.member-social {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+}
+
+.social-icon-box {
+    width: 25px; 
+    height: 25px;
+    border-radius: 50%; 
+    background-color: white;
+    font-size: 0.8em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+}
+.social-icon-box.behance { color: #1769ff; } 
+.social-icon-box.dribbble { color: #ea4c89; } 
+.social-icon-box.twitter { color: #1da1f2; } 
+
+.work-with-us-btn {
+    background-color: white;
+    color: var(--yasil);
+    border: none;
+    padding: 12px 30px;
+    margin-top: 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    font-family: 'Proxima Nova', sans-serif;
+}
+
+.bg-ag { background-color: #fff; }
+.bg-yasil { background-color: var(--yasil); }
+.bg-boz { background-color: #f1f1f1; }
+
+@media only screen and (min-width: 768px) {
+    nav {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+    .logo{
+        margin-right: 150px;
+    }
+    menu { 
+        display: flex;
+        order: -1;
+        margin: -5px 0;
+    }
+    menu li a:hover, menu li a.active {
+        font-weight: bold;
+        border-top: 5px solid var(--yasil);
+    }
+    #search [type=submit]:hover { cursor: pointer; }
+    h1 { font-size: 3.4em;  }
+    #col3 { display: flex; }
+    #btn3 button.active, #btn3 button:hover {
+        color: #fff;
+        background: #2b9b2b;
+    }
+    #gallery {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        max-width: 950px;
+        margin: auto;
+    }
+    #gallery img {
+        width: 160px;
+        height: 160px;
+        object-fit: cover;
+    }
+    
+    .bg-boz {
+        padding: 30px 15px;
+    }
+    
+    #clients {
+        max-width: 1000px;
+        
+        gap: 20px 100px;
+    }
+    
+    #clients img {
+        
+        width: calc(25% - 30px);
+        max-width: 120px;
+    }
+    
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 5%; 
+    }
+
+    .about-us {
+        width: 30%; 
+    }
+    .recent-posts{
+        width: 25%;
+    }
+    .recent-posts ul {
+        margin: 0; 
+        max-width: 700px; 
+    }
+
+    .contact-us {
+        width: 25%;
+    }
+    
+    .contact-form {
+        max-width: 100%; 
+    }
+    
+    .contact-form input,
+    .contact-form textarea,
+    .send-btn {
+        width: 100%; 
+        max-width: none; 
+        text-align: left; 
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .team-members {
+        flex-direction: row; 
+        justify-content: center;
+        gap: 0;
+        margin: 50px auto 30px;
+        max-width: 1200px;
+    }
+
+    .member {
+        width: 20%; 
+        max-width: 200px;
+        padding: 0 10px;
+    }
+
+    .member hr{
+        margin: 10px 0;
+        justify-self: center;
+        height: 80px;
+        width: 2px;
+    }
+    
+    .member-name {
+        position: relative; 
+        padding-top: 5px; 
+        z-index: 1;
+    }
+
+    .work-with-us-btn {
+        margin-top: 50px;
+    }
+}
